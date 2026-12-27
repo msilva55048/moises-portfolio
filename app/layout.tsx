@@ -1,34 +1,26 @@
-import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import type { Metadata, Viewport } from 'next';
+import '@fontsource-variable/archivo/wdth.css';
 import './globals.css';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-});
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
-});
+const title = 'Moisés Moreira, desenvolvedor de software';
+const description =
+  'Sistemas web com automação e IA. Conheça a plataforma de agendamentos com robô de WhatsApp e assistente por voz que está no ar em um estúdio de unhas.';
 
 export const metadata: Metadata = {
-  title: 'Moisés — Desenvolvimento de Software, Projetos e Aprendizado',
-  description: 'Portfólio de Moisés: transição de carreira para desenvolvimento de software construída através de projetos digitais reais.',
+  metadataBase: new URL('https://moises-portfolio-gamma.vercel.app'),
+  title,
+  description,
+  icons: { icon: '/favicon.svg' },
+  openGraph: { title, description, locale: 'pt_BR', type: 'website', url: '/', images: [{ url: '/compartilhar.jpg', width: 1200, height: 630 }] },
+  twitter: { card: 'summary_large_image' },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: '#dfe9e3' };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

@@ -1,0 +1,7 @@
+.demo-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 2147483000; height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 12px; background: #123f35; color: #fff; font: 600 14px/1 system-ui, sans-serif; }
+.demo-bar a { color: #fff; text-decoration: none; white-space: nowrap; padding: 8px 0; }
+.demo-bar span { font-weight: 400; color: #c4d8ce; white-space: nowrap; }
+.demo-bar .demo-switch { background: #fff; color: #123f35; padding: 8px 12px; border-radius: 6px; }
+.demo-toast { position: fixed; left: 16px; right: 16px; bottom: 96px; z-index: 2147483000; margin: 0 auto; max-width: 420px; padding: 14px 16px; border-radius: 8px; background: #123f35; color: #fff; font: 500 15px/1.4 system-ui, sans-serif; text-align: center; }
+html body { padding-top: 44px !important; }
+.client-push-hint { display: none !important; }
