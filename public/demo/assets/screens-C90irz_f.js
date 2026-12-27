@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/AdminPanel-BVr8VpYX.js","assets/jsx-runtime-DM8jjn2R.js","assets/birthDate-Br319fnH.js","assets/supabase-C4MhMhMq.js","assets/birthDate-ClUY_kE6.css","assets/PublicSite-CsQXZtZO.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./index-sBw2Nyfi.js";var t=()=>e(()=>import(`./AdminPanel-BVr8VpYX.js`).then(e=>({default:e.AdminPanel})),__vite__mapDeps([0,1,2,3,4])),n=()=>e(()=>import(`./PublicSite-CsQXZtZO.js`).then(e=>({default:e.PublicSite})),__vite__mapDeps([5,1,2,3,4]));export{n,t};
